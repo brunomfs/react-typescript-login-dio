@@ -10,7 +10,12 @@ export const ButtonContainer = styled.button`
     border: 1px solid #81259D;
     border-radius: 21px;
 
-    &:hover {
+    &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+
+    &:enabled:hover {
         opacity: 0.6;
         cursor:pointer;
     }
